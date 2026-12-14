@@ -6,13 +6,33 @@
     align-items: center;
 
 }
+.search{
+    margin: 80px 100px 100px 100px;
+    display: flex;
+    justify-content: center;
+    gap: 9px;
+}
+.search input {
+     padding: 14px 32px;
+    border-radius: 30px;
+    border:2px solid #c7d4ff; ;
+}
+.search button{
+    padding: 4px 32px;
+    border-radius: 30px;
+    border: 2px solid #c7d4ff;;
+    background-color: #2f6fed;
+    color: white;
+    
+}
 
 .carte {
     width: 300px;
-    margin: 25px;
+    margin: 20px;
     border: 2px solid#c7d4ff;
     padding: 25px;
     border-radius: 30px;
+    box-shadow: 0 4px 12px rgba(47, 111, 237, 0.10);
     
     
 }
@@ -23,16 +43,42 @@
 }
 h2{
 color: #1e3a8a;
+margin-top: 10px;
 }
 p{
    color: #475569; 
 }
-.postuler{
-    margin-top: 16px;
+.details{
+    margin-top: 25px;
     margin-left: 60px;
     background-color:#2f6fed;
     color: white;
     border: 2px solid ;
     padding: 9px 30px;
     border-radius: 30px;
+}
+
+.Gategory{
+    font-size: 17px;
+   background-color: #2f6fed;
+    border-radius: 30px;
+    padding: 3px 16px;
+    margin:70px ;
+    
+
+}
+.Environment{
+   background-color: #d9f5ea; color: #1b8f6a; 
+}
+.Education{
+background-color: #dbe5ff;
+color:#1e3a8a;
+}
+.Social{
+background-color:  #fde8d9;
+color: #b45309;
+}
+.Health{
+background-color:#fde2e8 ;
+color:#be123c;
 }
