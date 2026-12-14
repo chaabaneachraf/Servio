@@ -1,1 +1,29 @@
-volunteer : city, name , email, age , find out mission, Tel , Profil, 
+
+(PK = clé primaire, #FK = clé étrangère)
+
+UTILISATEUR (id_utilisateur PK, email, mot_de_passe, role, id_langue #FK, date_inscription)
+
+VOLONTAIRE (id_utilisateur PK #FK, nom, prenom, telephone, bio, id_ville #FK)
+
+ORGANISATION (id_utilisateur PK #FK, nom_organisation, description, telephone,
+              adresse, statut_verification, id_ville #FK)
+
+VILLE (id_ville PK, nom)
+
+CATEGORIE (id_categorie PK, nom)
+
+MISSION (id_mission PK, titre, description, date_debut, date_fin, nb_places,
+         statut, id_organisation #FK, id_ville #FK, id_categorie #FK)
+
+CANDIDATURE (id_candidature PK, id_volontaire #FK, id_mission #FK,
+             date_candidature, statut, message)
+             -- UNIQUE (id_volontaire, id_mission)
+
+COMPETENCE (id_competence PK, nom)
+
+VOLONTAIRE_COMPETENCE (id_volontaire #FK, id_competence #FK)   -- PK composée
+
+MISSION_COMPETENCE (id_mission #FK, id_competence #FK)         -- PK composée
+
+LANGUE (id_langue PK, code, nom)    --  ar, en
+

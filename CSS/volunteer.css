@@ -1,0 +1,38 @@
+.missions {
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+
+}
+
+.carte {
+    width: 300px;
+    margin: 25px;
+    border: 2px solid#c7d4ff;
+    padding: 25px;
+    border-radius: 30px;
+    
+    
+}
+.carte p ,h2{
+    margin-bottom: 12px;
+    text-align: center;
+    
+}
+h2{
+color: #1e3a8a;
+}
+p{
+   color: #475569; 
+}
+.postuler{
+    margin-top: 16px;
+    margin-left: 60px;
+    background-color:#2f6fed;
+    color: white;
+    border: 2px solid ;
+    padding: 9px 30px;
+    border-radius: 30px;
+}
