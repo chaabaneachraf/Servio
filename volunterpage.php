@@ -33,6 +33,7 @@
         </div>
 
         <section class="missions">
+
             <!-- First Maission-->
              <?php  foreach( $missions as $mission) : ?>
             <article class="carte">
@@ -44,7 +45,7 @@
                 <p><?= htmlspecialchars($mission['Organization']);?></p>
                 <p><?= htmlspecialchars($mission['city']);?> </p>
                 <p><?= date('d M Y' , strtotime($mission['date']));?></p>
-                <a class="details" href="#">View details</a>
+                <a class="details" href="details.html?id=<?=$mission['id']?>" >View details..</a>
             </article>
             <?php endforeach; ?>
         </section>

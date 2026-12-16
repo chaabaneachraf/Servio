@@ -16,7 +16,7 @@ body {
 .header-page {
 
     
-    width: 95%;
+    width: 100%;
 }
 
 
@@ -49,7 +49,7 @@ span {
 
 .info li {
     border: 2px solid #E5E7EB;
-    padding: 8px 15px;
+    padding: 6px 9px;
     border-radius: 50px;
     background-color:
         #2563EB;
@@ -117,7 +117,40 @@ input {
 .four p {
     padding: 10px 12px;
 }
-footer{
+
+.footer {
+    background: #2563EB;
+    color: white;
+    padding: 40px 20px 15px;
+    margin-top: 60px;
+    width: 100%;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col a {
+    color: #dbe4ff;
+    text-decoration: none;
+}
+
+.footer-col a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.footer-bottom {
     text-align: center;
-    font-size: 19px;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #b6c4f2;
 }
